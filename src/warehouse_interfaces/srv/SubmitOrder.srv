@@ -1,0 +1,6 @@
+string pickup_station
+string dropoff_station
+---
+bool accepted
+uint32 order_id
+string message

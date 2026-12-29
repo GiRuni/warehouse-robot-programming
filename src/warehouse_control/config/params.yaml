@@ -1,0 +1,49 @@
+/**:
+  ros__parameters:
+    station_names: ['charger', 'A', 'B', 'C']
+    station_x: [0.0, 3.0, 3.0, 6.0]
+    station_y: [0.0, 2.0, -2.0, 0.0]
+
+go_to_point_server:
+  ros__parameters:
+    use_sim_time: true
+    max_linear: 0.5
+    max_angular: 1.0
+    min_linear: 0.05
+    kp_linear: 1.0
+    kp_angular: 2.0
+    goal_tolerance: 0.15
+    align_threshold: 0.4
+    goal_timeout: 90.0
+    odom_timeout: 3.0
+
+battery_simulator:
+  ros__parameters:
+    use_sim_time: true
+    initial_level: 100.0
+    idle_drain: 0.1
+    move_drain: 2.0
+    charge_rate: 5.0
+    charger_x: 0.0
+    charger_y: 0.0
+    charger_radius: 0.4
+
+order_manager:
+  ros__parameters:
+    use_sim_time: true
+    load_time: 2.0
+    unload_time: 2.0
+    max_queue: 5
+    low_battery_threshold: 35.0
+    full_battery_threshold: 95.0
+    dock_settle_time: 1.0
+    charge_timeout: 120.0
+    charge_retry_delay: 5.0
+    demo_order_enabled: false
+    demo_order_pickup: 'A'
+    demo_order_dropoff: 'B'
+    demo_order_delay: 3.0
+
+rviz_markers:
+  ros__parameters:
+    use_sim_time: true
